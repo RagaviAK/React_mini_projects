@@ -1,0 +1,40 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+#main{
+    background-color: rgb(141, 141, 237);
+    width:40rem;
+    height: 40rem;
+    text-align: center;
+    margin:auto;
+    padding:2rem;
+}
+.btn{
+    background-color:rgb(24, 23, 23);
+    color:white;
+    padding:4px 5px;
+    margin:5px;
+    font-size:1rem ;
+    border-radius: 5px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+.input-style{
+    padding:7px;
+    width:25rem;
+    border-radius:5px;
+    border: 2px solid black;
+}
+ol{
+    list-style-type:None;
+padding:None;
+}
+.task-items{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 5px;
+    padding-left: 1rem;
+    font-size:1.2rem ;
+    color:white;
+}

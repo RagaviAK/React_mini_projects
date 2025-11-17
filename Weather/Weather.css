@@ -1,0 +1,125 @@
+body{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    width:100vw;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(102, 102, 184);
+}
+*{
+    font-family:Arial, Helvetica, sans-serif;
+}
+.container{
+    width: 30rem;
+    height: 40rem;
+    background-color: rgb(208, 228, 245);
+    padding:1.5rem;
+    border-radius: 15px;
+    box-shadow: 2px 8px 12px rgba(0, 0, 0, 0.2);;
+}
+.search-bar{
+    display: flex;
+    background-color:white;
+    padding:5px;
+    border-radius: 5px;
+    border: 2px solid  rgb(102, 102, 184);
+
+
+}
+.search-bar input{
+    padding: 5px;
+    flex:1;
+    border:none;
+    outline: none;
+    font-size:1.3rem;
+}
+.search-bar img{
+    width: 25px;
+    height: 25px;
+    margin-top: 5px;
+    cursor: pointer;
+}
+.weather-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.weather-icon{
+    margin:10px;
+    width:10rem;
+    height: 10rem;
+}
+.weather-icon img{
+    width: 100%;
+}
+.weather-container .attributes{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.attributes h3{
+    margin: 8px auto;
+    text-transform: uppercase;
+}
+.attributes .temp{
+    font-size: 1.5rem;
+    color: rgb(19, 40, 81);
+
+}
+.attributes .place{
+    font-size: 2rem;
+     color: rgb(7, 65, 182);
+
+}
+.attributes .country{
+    font-size: 1.6rem;
+    color:rgb(70, 72, 73);
+}
+.lang-lat{
+    width: 40%;
+    display: flex;
+    justify-content: space-between;
+}
+.lang ,.lat,.loading{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: rgb(65, 66, 69);
+    font-size: 2rem;
+}
+.lang p,.lat p{
+    font-size: 1.2rem;
+    margin-top:20px;
+    margin-bottom: 10px;
+}
+.lang span,.lat span,.humidty span,.windspeed span{
+    font-size:1.2rem;
+}
+.hum-wind{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding:25px 10px;
+
+}
+.hum-wind img{
+    width:5rem;
+}
+
+.humidty,.windspeed{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+    color:rgb(46, 43, 43)
+}
+.loading{
+    height: 100%;
+
+}
